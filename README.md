@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Stripe Customer Billing Portal](https://stripe.com)**  
-
-  No-code hosted customer portal enabling subscribers to upgrade/downgrade plans, update payment methods, apply promo codes, download invoices, and cancel or pause subscriptions.
-
-
-
-- **[Chargebee Self-Serve Portal](https://chargebee.com)**  
-
-  Embeddable and hosted subscription management portal supporting multi-currency plan changes, add-on management, tax ID updates, and automated retention offers.
-
-
-
-- **[Paddle Billing & Customer Portal](https://paddle.com)**  
-
-  Merchant-of-Record (MoR) billing platform providing localized checkout overlays and self-service subscriber portals with global sales tax/VAT handling built in.
-
-
-
-- **[Recurly Hosted Payment & Account Management Pages](https://recurly.com)**  
-
-  PCI-compliant hosted account management pages allowing customers to update billing info, view invoice histories, and manage multi-subscription accounts.
-
-
-
-- **[Zuora Self-Service & Payment Pages](https://zuora.com)**  
-
-  Enterprise subscriber self-service portal supporting complex B2B contract amendments, seat additions, usage breakdowns, and multi-entity payment gateways.
-
-
-
-- **[Maxio Billing Portal](https://maxio.com)**  
-
-  B2B SaaS billing and customer portal offering self-service invoice payments, ACH/card updates, usage visibility, and NetSuite/QuickBooks synchronization.
-
-
-
-- **[Zoho Billing (formerly Zoho Subscriptions) Client Portal](https://zoho.com)**  
-
-  Hosted self-service customer portal featuring GST/VAT-ready invoice downloads, hosted payment pages, subscription upgrades, and automated dunning retries.
-
-
-
-- **[FreshBooks Client Portal](https://freshbooks.com)**  
-
-  Client-facing billing and project portal enabling customers to review estimates, approve proposals, pay recurring invoices online, and download statements.
-
-
-
-- **[Lago Cloud (Hosted Customer Portal)](https://getlago.com)**  
-
-  Managed cloud edition of open-source Lago featuring an embeddable customer billing portal for real-time metered usage tracking, wallet top-ups, and invoice history.
-
-
-
-- **[Billflow (formerly Servicebot)](https://billflow.io)**  
-
-  Embeddable no-code Stripe billing UI components (pricing tables, checkout, and customer portals) designed to drop self-service subscription management into SaaS apps.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Stripe Customer Billing Portal](https://stripe.com)** | No-code hosted customer portal enabling subscribers to upgrade/downgrade plans, update payment methods, apply promo codes, download invoices, and cancel or pause subscriptions. | 0.7% of billing volume (+ 2.9% + $0.30 standard card processing) | No forever-free tier; free sandbox/test mode with no live volume | ~$159B valuation (~$6.8B est. annual revenue) |
+| **[Zoho Billing (formerly Zoho Subscriptions) Client Portal](https://zoho.com)** | Hosted self-service customer portal featuring GST/VAT-ready invoice downloads, hosted payment pages, subscription upgrades, and automated dunning retries. | ~$20–$30/mo (Standard/Basic paid tier, scales by customer count) | 14-day free trial on paid plans (Zoho Invoice is forever free; Zoho Books Free capped at 1,000 invoices/yr) | ~$12.5B est. valuation (~$1.5B annual revenue) |
+| **[Chargebee Self-Serve Portal](https://chargebee.com)** | Embeddable and hosted subscription management portal supporting multi-currency plan changes, add-on management, tax ID updates, and automated retention offers. | $599/mo (Performance, billed annually) after free tier | Forever-free Starter tier up to $250,000 cumulative lifetime billing (0.75% overage fee thereafter) | $3.5B valuation (~$200M+ ARR) |
+| **[Zuora Self-Service & Payment Pages](https://zuora.com)** | Enterprise subscriber self-service portal supporting complex B2B contract amendments, seat additions, usage breakdowns, and multi-entity payment gateways. | Custom quote-based (Launch tier supports up to ~25,000 active subscribers) | No forever-free tier; sales-requested developer sandbox / limited trial | $1.7B acquisition valuation (~$400M+ ARR) |
+| **[Paddle Billing & Customer Portal](https://paddle.com)** | Merchant-of-Record (MoR) billing platform providing localized checkout overlays and self-service subscriber portals with global sales tax/VAT handling built in. | 5% + $0.50 per transaction (Essentials pay-as-you-go MoR) | No forever-free tier; free sandbox environment (live payouts require $100 minimum balance) | $1.4B valuation (~$105M est. annual revenue) |
+| **[FreshBooks Client Portal](https://freshbooks.com)** | Client-facing billing and project portal enabling customers to review estimates, approve proposals, pay recurring invoices online, and download statements. | $23/mo (Lite plan, or ~$20.70/mo billed annually; +$11/mo per extra user) | 30-day free trial (no credit card required, full features); Lite capped at 5 billable clients | $1B+ valuation (Series E unicorn) |
+| **[Maxio Billing Portal](https://maxio.com)** | B2B SaaS billing and customer portal offering self-service invoice payments, ACH/card updates, usage visibility, and NetSuite/QuickBooks synchronization. | $599/mo (Grow plan, up to $100k/mo billings) | Free Build/Sandbox plan (30-day evaluation / developer API testing, no live billing) | ~$169M total funding (private late-stage) |
+| **[Recurly Hosted Payment & Account Management Pages](https://recurly.com)** | PCI-compliant hosted account management pages allowing customers to update billing info, view invoice histories, and manage multi-subscription accounts. | $249/mo (Starter plan, includes first $40k/mo billing volume; 0.9% overage) | 90-day free trial on Starter plan | Private (enterprise-backed, billions in TPV) |
+| **[Lago Cloud (Hosted Customer Portal)](https://getlago.com)** | Managed cloud edition of open-source Lago featuring an embeddable customer billing portal for real-time metered usage tracking, wallet top-ups, and invoice history. | 0.7% of processed billings + $20/M events (Launch PAYG); Scale from $1,000/mo ($12k/yr) | Launch tier: first $100,000 processed billings & 5M events free; Self-hosted OSS core is forever free (AGPLv3) | Private startup (YC S21, undisclosed valuation/ARR) |
+| **[Billflow (formerly Servicebot)](https://billflow.io)** | Embeddable no-code Stripe billing UI components (pricing tables, checkout, and customer portals) designed to drop self-service subscription management into SaaS apps. | Historically tiered by MRR volume (discontinued as standalone) | Historically 7–14 day free trial (now integrated into Stripe) | Acquired by Stripe in Dec 2021 (undisclosed terms; standalone ops ceased) |
 
 
 
