@@ -65,52 +65,52 @@ The global **subscription and billing management software market** is estimated 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[Odoo (Customer Portal, Subscriptions & Invoicing)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (Customer Portal, Subscriptions & Invoicing)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite providing an out-of-the-box `/my` Customer Portal where subscribers manage recurring plans, update payment tokens, and pay invoices online.
 
-- **[Hyperswitch (by Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+- **[Hyperswitch (by Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   Fast, open-source payment switch written in Rust providing unified PCI-compliant payment sheets, saved payment method vaults, and multi-PSP checkout orchestration.
 
-- **[ERPNext (Frappe Customer Portal & Subscriptions)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (Frappe Customer Portal & Subscriptions)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Full-featured open-source ERP offering a built-in web Customer Portal for viewing quotes, sales orders, recurring subscription invoices, and payment receipts.
 
-- **[OpenSaaS (by Wasp)](https://github.com/wasp-lang/open-saas)** [![GitHub stars](https://img.shields.io/github/stars/wasp-lang/open-saas?style=social&color=white)](https://github.com/wasp-lang/open-saas/stargazers)  
+- **[OpenSaaS (by Wasp)](https://github.com/wasp-lang/open-saas)** [![GitHub_Stars](https://img.shields.io/github/stars/wasp-lang/open-saas?style=social&color=white)](https://github.com/wasp-lang/open-saas/stargazers)  
   Free, open-source SaaS boilerplate with built-in Stripe/LemonSqueezy subscription management, customer billing portal links, and credit-based usage flows.
 
-- **[Lago](https://github.com/getlago/lago)** [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
+- **[Lago](https://github.com/getlago/lago)** [![GitHub_Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
   Modern open-source metering and usage-based billing platform featuring a built-in, embeddable Customer Portal for real-time usage graphs, prepaid credit wallets, and PDF invoice downloads.
 
-- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Leading open-source invoicing and billing platform featuring a full white-label Client Portal where customers view quotes, pay recurring invoices, manage auto-bill cards, and download statements.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Open-source online accounting and invoicing software with a dedicated Client Portal for viewing recurring invoices, making online payments, and tracking transaction history.
 
-- **[Crater Invoice](https://github.com/crater-invoice/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
+- **[Crater Invoice](https://github.com/crater-invoice/crater)** [![GitHub_Stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
   Open-source invoicing web and mobile application built on Laravel and Vue with a dedicated Customer Portal for viewing invoices, estimates, and online payments.
 
-- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   Open-source ERP & CRM suite featuring a built-in customer portal for subscription management, recurring invoices, and online payment links.
 
-- **[Kill Bill & Kaui](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill & Kaui](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Enterprise-grade open-source subscription billing and payments platform paired with Kaui admin/portal UIs for managing plans, payment methods, invoices, and account credits.
 
-- **[OpenMeter](https://github.com/openmeterio/openmeter)** [![GitHub stars](https://img.shields.io/github/stars/openmeterio/openmeter?style=social&color=white)](https://github.com/openmeterio/openmeter/stargazers)  
+- **[OpenMeter](https://github.com/openmeterio/openmeter)** [![GitHub_Stars](https://img.shields.io/github/stars/openmeterio/openmeter?style=social&color=white)](https://github.com/openmeterio/openmeter/stargazers)  
   Open-source real-time usage metering and billing engine built for AI, API, and cloud infrastructure companies to power usage-based customer portals.
 
-- **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
+- **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub_Stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
   Lightweight open-source PHP/Symfony invoicing application with a clean client portal for quotes, recurring billing, and multi-gateway payments.
 
 ### 🧩 Additional Strong Open-Source Options
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) for automating failed-payment dunning emails, card-expiration reminders, and Slack notifications when customers upgrade or cancel.
-- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers) for securing customer portal logins with magic links, MFA, and B2B organization SSO.
-- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers) for modern self-hosted identity, OIDC/SAML SSO, and tenant-isolated customer portal authentication.
-- **[Gotenberg](https://github.com/gotenberg/gotenberg)** [![GitHub stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers) for rendering branded HTML/CSS invoice and usage statement PDFs on demand.
-- **[WeasyPrint](https://github.com/Kozea/WeasyPrint)** [![GitHub stars](https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white)](https://github.com/Kozea/WeasyPrint/stargazers) for generating crisp, print-ready PDF invoices and billing statements from HTML/CSS templates.
-- **[Invopop (GOBL)](https://github.com/invopop/gobl)** [![GitHub stars](https://img.shields.io/github/stars/invopop/gobl?style=social&color=white)](https://github.com/invopop/gobl/stargazers) for generating legally compliant e-invoices (PEPPOL, Factur-X, ZATCA, CFDI) downloadable inside customer portals.
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) for automating failed-payment dunning emails, card-expiration reminders, and Slack notifications when customers upgrade or cancel.
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers) for securing customer portal logins with magic links, MFA, and B2B organization SSO.
+- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers) for modern self-hosted identity, OIDC/SAML SSO, and tenant-isolated customer portal authentication.
+- **[Gotenberg](https://github.com/gotenberg/gotenberg)** [![GitHub_Stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers) for rendering branded HTML/CSS invoice and usage statement PDFs on demand.
+- **[WeasyPrint](https://github.com/Kozea/WeasyPrint)** [![GitHub_Stars](https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white)](https://github.com/Kozea/WeasyPrint/stargazers) for generating crisp, print-ready PDF invoices and billing statements from HTML/CSS templates.
+- **[Invopop (GOBL)](https://github.com/invopop/gobl)** [![GitHub_Stars](https://img.shields.io/github/stars/invopop/gobl?style=social&color=white)](https://github.com/invopop/gobl/stargazers) for generating legally compliant e-invoices (PEPPOL, Factur-X, ZATCA, CFDI) downloadable inside customer portals.
 
 > **💡 Frameworks for building custom systems**: Combine **Lago** or **Kill Bill** (subscription & metered billing engine), **Hyperswitch** (PCI-compliant payment vault & checkout UI), **WeasyPrint / Gotenberg** (on-demand PDF invoice generation), and **Next.js + Keycloak** (customer self-service portal) for a sovereign Customer Billing Portal stack.
 
